@@ -176,3 +176,11 @@ The URL format is `https://optimism.nownodes.io/?API_key=<API key from NOWNodes`
 
 - OP Mainnet
 - OP Sepolia
+
+## OpenChainBench
+
+[OpenChainBench](https://openchainbench.com) is a real-time, open-source RPC benchmarking platform that continuously measures latency, finality time, and reliability across OP Mainnet and other EVM chains. Runs automated probes against major RPC providers (Alchemy, Infura, QuickNode, etc.) and publishes live leaderboards with p50/p95/p99 percentiles. Useful for developers choosing an RPC provider or monitoring endpoint SLAs. Open-source: https://github.com/ChainBench/OpenChainBench
+
+### Supported Networks
+
+- OP Mainnet
