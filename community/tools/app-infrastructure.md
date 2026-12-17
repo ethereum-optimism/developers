@@ -18,3 +18,7 @@ Building on blockchain from scratch is often tedious, difficult to integrate, an
 You can explore the REST API reference at: [https://docs-api.owlprotocol.xyz](https://docs-api.owlprotocol.xyz/).
 
 Check out their docs at [docs.owlprotocol.xyz](https://docs.owlprotocol.xyz), or get started with their easy [tutorial](https://docs.owlprotocol.xyz/quickstart).
+
+## [Bitpont Swap Quote API](https://www.bitpont.com/developers/quotes/)
+
+Wallet developers can request exact-input swap quotes on OP Mainnet with `POST /api/v1/agent/services/quote/optimism-swap`. Use token contract addresses and an input amount in base units. Each available route reports expected and minimum output. Check `rankingNote` for missing gas or approval costs before comparing routes.
