@@ -18,3 +18,7 @@ Building on blockchain from scratch is often tedious, difficult to integrate, an
 You can explore the REST API reference at: [https://docs-api.owlprotocol.xyz](https://docs-api.owlprotocol.xyz/).
 
 Check out their docs at [docs.owlprotocol.xyz](https://docs.owlprotocol.xyz), or get started with their easy [tutorial](https://docs.owlprotocol.xyz/quickstart).
+
+## [Bitpont quote API and MCP](https://www.bitpont.com/developers/quotes/)
+
+For OP Mainnet swaps, pass token addresses, base units, wallet and slippage to `POST /api/v1/agent/services/quote/optimism-swap`. Check `rankingNote` for omitted costs. For Mode, World Chain, Soneium and Zora, [connect via MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) at `https://www.bitpont.com/api/v1/mcp`. Use `bitpont_read_bridge_tokens` to match tokens by chain and address.
